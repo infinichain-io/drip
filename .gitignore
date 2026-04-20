@@ -1,0 +1,26 @@
+# binaries
+/bin/
+/dist/
+/drip
+*.exe
+
+# go
+*.test
+*.out
+vendor/
+
+# local data
+.drip/
+*.db
+*.bolt
+
+# env / secrets
+.env
+.env.*
+*.keystore
+keystore/
+
+# editors
+.idea/
+.vscode/
+.DS_Store
